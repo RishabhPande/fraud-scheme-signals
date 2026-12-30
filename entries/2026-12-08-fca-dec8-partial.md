@@ -33,3 +33,5 @@ unauthorised firm with a US address (two); clone firm (one); unauthorised firm w
 ## Limits
 
 These are authorisation warnings, not findings that each firm committed fraud beyond what the FCA states. Phone numbers, street addresses and email addresses in the notices are deliberately not reproduced. Signals above are review hypotheses only, not validated detection rules.
+
+**Correction (30 Dec 2026):** the FTC did publish an alert after 3 Dec: one dated 7 Dec 2026 on online safety when giving a child a device. The source check behind this entry missed it.
