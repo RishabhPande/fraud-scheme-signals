@@ -1,4 +1,4 @@
-# FCA Warning List: nine additions 13 Nov 2026 plus one late 12 Nov update, and an FTC alert from 10 Nov (recorded 13 Nov 2026)
+# FCA Warning List: nine additions 13 Nov 2026 plus one late 12 Nov update, and an FTC alert from 12 Nov (recorded 13 Nov 2026)
 
 - **Recorded:** 13 Nov 2026
 - **Sources:** FCA Warning List - https://www.fca.org.uk/consumers/warning-list-unauthorised-firms ; FTC Consumer Alerts - https://consumer.ftc.gov/consumer-alerts
@@ -22,7 +22,7 @@ Updated on the list 12/11/2026, missed by the 12 Nov morning read:
 
 - **adm-group.ac / adm-group.co / adm-group.cc** (first published 20/08/2026) - https://www.fca.org.uk/news/warnings/adm-groupac-adm-groupco-adm-groupcc
 
-FTC consumer alert published 10/11/2026, surfaced after the 11 Nov source read:
+FTC consumer alert published 12/11/2026, surfaced after the 11 Nov source read:
 
 - **How to spot fake FTC websites and FTC impersonators** - https://consumer.ftc.gov/consumer-alerts/2026/11/how-spot-fake-ftc-websites-and-ftc-impersonators
 
@@ -44,3 +44,5 @@ unauthorised firm; clone firm (CheapCuva); regulator impersonation (FTC); bank/s
 ## Other sources
 
 - OFAC recent actions: nothing new since 9 Nov 2026.
+
+**Correction (30 Dec 2026):** the FTC website-impersonation alert is dated 12 Nov 2026 on the FTC's site. This entry first gave 10 Nov.
